@@ -1,0 +1,1 @@
+Doğrulama katında en etkili ham öznitelik number_inpatient; bu ilişki öngörücüdür, nedensel olarak yorumlanmamalıdır.

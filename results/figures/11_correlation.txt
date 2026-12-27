@@ -1,0 +1,1 @@
+Hedefle en güçlü doğrusal ilişki bile zayıf (number_inpatient, |r|=0.166), bu yüzden birçok özniteliği birlikte kullanan modeller gerekir.

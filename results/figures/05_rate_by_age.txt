@@ -1,0 +1,1 @@
+Oran %2.4 ile %14.9 arasında değişiyor (n>=100 gruplar); yaş sıralı sayısal öznitelik olarak tutulur.

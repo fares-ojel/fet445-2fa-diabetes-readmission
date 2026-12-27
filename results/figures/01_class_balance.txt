@@ -1,0 +1,1 @@
+Pozitif sınıf yalnızca %11.4 olduğu için birincil ölçüt PR-AUC seçildi ve sınıf ağırlığı kullanılacak.

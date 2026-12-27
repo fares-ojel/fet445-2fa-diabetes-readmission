@@ -1,0 +1,37 @@
+| Öznitelik                |   Cramér V |
+|:-------------------------|-----------:|
+| discharge_disposition_id |     0.1142 |
+| medical_specialty        |     0.0614 |
+| insulin                  |     0.0457 |
+| diag_3                   |     0.0381 |
+| payer_code               |     0.0322 |
+| diag_1                   |     0.029  |
+| metformin                |     0.0284 |
+| diag_2                   |     0.0273 |
+| admission_source_id      |     0.0263 |
+| diabetesMed              |     0.0248 |
+| A1Cresult                |     0.021  |
+| admission_type_id        |     0.0209 |
+| change                   |     0.0189 |
+| race                     |     0.0187 |
+| max_glu_serum            |     0.0157 |
+| repaglinide              |     0.0102 |
+| rosiglitazone            |     0.0097 |
+| pioglitazone             |     0.0093 |
+| glipizide                |     0.0088 |
+| glimepiride              |     0.008  |
+| glyburide                |     0.007  |
+| acarbose                 |     0.0059 |
+| nateglinide              |     0.0058 |
+| gender                   |     0.0046 |
+| chlorpropamide           |     0.0042 |
+| miglitol                 |     0.0041 |
+| glipizide-metformin      |     0.004  |
+| glyburide-metformin      |     0.0037 |
+| tolbutamide              |     0.0025 |
+| metformin-rosiglitazone  |     0.0018 |
+| troglitazone             |     0.0018 |
+| tolazamide               |     0.0015 |
+| acetohexamide            |     0.0013 |
+| glimepiride-pioglitazone |     0.0013 |
+| metformin-pioglitazone   |     0.0013 |

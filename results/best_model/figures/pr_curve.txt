@@ -1,0 +1,1 @@
+PR-AUC 0.240, rastgele düzey 0.114; eşik seçimi klinik ekibin kaldırabileceği yanlış alarm sayısına göre yapılmalıdır.

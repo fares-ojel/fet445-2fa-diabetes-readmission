@@ -1,0 +1,1 @@
+Oran %8.6 ile %47.7 arasında değişiyor (n>=100 gruplar); geçmiş başvuru sayıları ve toplamları öznitelik olarak korunur.

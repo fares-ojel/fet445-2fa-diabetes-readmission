@@ -1,0 +1,1 @@
+ROC-AUC 0.675 sınırlı bir sıralama gücünü gösterir ve dengesiz veride PR-AUC ile birlikte okunmalıdır.

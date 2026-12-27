@@ -1,0 +1,1 @@
+Oran %9.5 ile %13.2 arasında değişiyor (n>=100 gruplar); ham ICD-9 kodları yerine tanı grupları kullanılır.

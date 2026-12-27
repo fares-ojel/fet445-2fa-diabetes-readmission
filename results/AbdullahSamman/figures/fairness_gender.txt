@@ -1,0 +1,1 @@
+gender alt gruplarında recall 0.474 ile 0.507 arasında değişiyor; küçük gruplardaki farklar belirsizdir ve dağıtımdan önce ayrıca doğrulanmalıdır.

@@ -1,0 +1,1 @@
+Eşiği aşan sütun(lar) weight modelden çıkarılır, diğer eksikler kat içinde 'Missing' veya medyanla doldurulur.

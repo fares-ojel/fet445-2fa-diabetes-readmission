@@ -1,0 +1,1 @@
+Oran %9.7 ile %11.7 arasında değişiyor (n>=100 gruplar); 'None' ayrı ve bilgi taşıyan bir kategori olarak korunur.

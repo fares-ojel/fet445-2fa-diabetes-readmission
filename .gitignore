@@ -1,0 +1,18 @@
+# Geçici ve yeniden üretilebilir ara dosyalar
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+results/**/checkpoints/
+results/**/cache/
+results/quick/
+models/quick/
+# Teslim arşivleri ve büyük video (video için sıkıştırın veya Git LFS kullanın)
+*.zip
+# Türetilmiş veri setleri depoya girmez
+data/*
+!data/diabetes_130_raw.csv
+!data/splits/
+!data/splits/split_indices.npz

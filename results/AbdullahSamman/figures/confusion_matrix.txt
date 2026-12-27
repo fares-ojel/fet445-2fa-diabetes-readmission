@@ -1,0 +1,1 @@
+Model 2263 erken yatışın 1113 tanesini yakalayıp 1150 tanesini kaçırırken 4333 yanlış alarm üretti; bu nedenle çıktı tek başına karar değil, takip önceliklendirmesi olarak kullanılmalıdır.

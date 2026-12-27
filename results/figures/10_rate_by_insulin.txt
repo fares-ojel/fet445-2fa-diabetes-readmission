@@ -1,0 +1,1 @@
+Oran %10.2 ile %14.3 arasında değişiyor (n>=100 gruplar); doz durumu ve doz değişikliği sayısı öznitelik olarak tutulur.

@@ -1,0 +1,1 @@
+age alt gruplarında recall 0.445 ile 0.585 arasında değişiyor; küçük gruplardaki farklar belirsizdir ve dağıtımdan önce ayrıca doğrulanmalıdır.

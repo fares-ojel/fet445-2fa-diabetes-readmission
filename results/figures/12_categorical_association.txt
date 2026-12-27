@@ -1,0 +1,1 @@
+En ilişkili kategorik öznitelik discharge_disposition_id (V=0.114); tek tek ilişkiler zayıf olduğundan seçim tekniği kat içinde sınanacaktır.

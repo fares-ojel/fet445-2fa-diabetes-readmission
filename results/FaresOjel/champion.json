@@ -1,0 +1,14 @@
+{
+  "member": "FaresOjel",
+  "model": "Extra Trees",
+  "subset": "Tümü",
+  "n_features": 177,
+  "params": {
+    "model__min_samples_leaf": 20,
+    "model__max_features": 0.15,
+    "model__max_depth": 20
+  },
+  "cv_pr_auc": 0.22870633307304714,
+  "fast_mode": false,
+  "sklearn": "1.6.1"
+}

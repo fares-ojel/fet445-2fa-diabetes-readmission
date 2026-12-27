@@ -1,0 +1,1 @@
+Sınıflar büyük ölçüde örtüşüyor ve sayım değişkenleri sağa çarpık; doğrusal olmayan modeller denenmeli ve uç değerler kırpılmalıdır.

@@ -1,0 +1,1 @@
+ÇD PR-AUC'ye göre en iyi yapılandırma Extra Trees (Tümü, 177 öznitelik) olup 0.2287 ± 0.0093 değerine ulaştı; bu, en iyi kukla modelin (0.1139) 2.01 katıdır. Bu modelin eğitim-ÇD PR-AUC farkı 0.2705; en büyük aşırı öğrenme farkı Extra Trees (Tümü) modelinde 0.2705 olarak görüldü. Seçilmiş alt küme, tüm özniteliklere göre ÇD PR-AUC'yi modeller ortalamasında -0.0007 değiştirdi.
