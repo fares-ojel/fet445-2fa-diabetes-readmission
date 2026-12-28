@@ -14,8 +14,8 @@ Veri Madenciliği (FET445) Final Projesi, Dr. Yıldız Karadayı. **Grup 2FA**
 | Fares Ojel | 22040301096 | `notebooks/FaresOjel_22040301096_2FA_FET445_1.ipynb` | Filtre: ANOVA F |
 | Abdullah Samman | 22040301110 | `notebooks/AbdullahSamman_22040301110_2FA_FET445_1.ipynb` | Gömülü: L1 lojistik regresyon |
  
-**Sunum videosu (YouTube):** BAĞLANTIYI_EKLEYİN  
-**GitHub:** BAĞLANTIYI_EKLEYİN
+**Sunum videosu (YouTube):** https://www.youtube.com/watch?v=25c5HnIzH9w  
+**GitHub:** https://github.com/fares-ojel/fet445-2fa-diabetes-readmission
  
 ### Araştırma sorusu
 Bir yatış kaydındaki bilgilerle hastanın 30 gün içinde yeniden yatacağı (`readmitted == '<30'` → 1, diğerleri → 0) ne ölçüde tahmin edilebilir; hangi model ve öznitelik seçimi yolu en iyisidir?
