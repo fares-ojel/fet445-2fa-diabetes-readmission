@@ -85,8 +85,8 @@ Data Mining (FET445) Final Project, Dr. Yıldız Karadayı. **Group 2FA**
 | Fares Ojel | 22040301096 | `notebooks/FaresOjel_22040301096_2FA_FET445_1.ipynb` | Filter: ANOVA F |
 | Abdullah Samman | 22040301110 | `notebooks/AbdullahSamman_22040301110_2FA_FET445_1.ipynb` | Embedded: L1 logistic regression |
  
-**Presentation video (YouTube):** ADD_LINK  
-**GitHub:** ADD_LINK
+**Presentation video (YouTube):** https://www.youtube.com/watch?v=25c5HnIzH9w  
+**GitHub:** https://github.com/fares-ojel/fet445-2fa-diabetes-readmission
  
 ### Research question
 How well can we predict, from a single encounter record, that a patient will be readmitted within 30 days (`readmitted == '<30'` → 1, otherwise 0), and which model and feature selection path works best?
